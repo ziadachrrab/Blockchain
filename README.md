@@ -337,10 +337,6 @@ Blockchain/
     └── pubspec.yaml
 ```
 
-## Security Notes
-
- **NEVER commit private keys!** Use `.env` files and add to `.gitignore`. Only use Ganache keys for local testing.
-
 ## Tech Stack
 
 - Solidity 0.8.21 | Truffle v5.11.5 | Ganache CLI v6.12.2
@@ -354,5 +350,3 @@ Blockchain/
 - Solidity: https://docs.soliditylang.org
 
 ---
-
-**Need help?** Check browser console (F12), verify Ganache is running on port 7545, ensure contract is deployed.
