@@ -27,7 +27,7 @@ cd flutter_app
 flutter run -d edge --web-port=8080
 ```
 
-🎉 **DApp live at http://localhost:8080!**
+ **DApp live at http://localhost:8080!**
 
 ## Detailed Setup
 
@@ -51,7 +51,7 @@ truffle compile
 truffle migrate --network development
 ```
 
-✅ Contract address saved to `flutter_app/src/artifacts/HelloWorld.json`
+ Contract address saved to `flutter_app/src/artifacts/HelloWorld.json`
 
 ### 4. Install Flutter Dependencies
 
@@ -249,7 +249,7 @@ contract HelloWorld {
 
 ## Security Best Practices
 
-⚠️ **Important Security Notes:**
+ **Important Security Notes:**
 
 - **NEVER commit private keys** to version control
 - Use `.env` files for sensitive data
@@ -339,7 +339,7 @@ Blockchain/
 
 ## Security Notes
 
-⚠️ **NEVER commit private keys!** Use `.env` files and add to `.gitignore`. Only use Ganache keys for local testing.
+ **NEVER commit private keys!** Use `.env` files and add to `.gitignore`. Only use Ganache keys for local testing.
 
 ## Tech Stack
 
