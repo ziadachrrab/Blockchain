@@ -1,0 +1,20 @@
+name: flutter_dapp
+description: A minimal Flutter DApp that interacts with a Truffle/Ganache HelloWorld contract.
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  web3dart: ^2.7.3
+  http: ^1.2.0
+  web_socket_channel: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - src/artifacts/HelloWorld.json
